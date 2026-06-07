@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>تقرير مبادرة: أيدٍ متصافحة.. قلوب متسامحة</title>
+<style>
+:root { --ink:#13232f; --muted:#64748b; --bg:#f7f8f5; --paper:#ffffff; --green:#356b4f; --olive:#7c8d4c; --gold:#c68b2c; --line:#dce3dc; --soft:#eef5ef; --shadow:0 12px 32px rgba(18,35,47,.10); }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; font-family:"Noto Naskh Arabic","Amiri","Arial",sans-serif; color:var(--ink); background:linear-gradient(180deg,#f6f7f2,#edf3ed 45%,#f8faf7); line-height:1.85; }
+a { color:#116149; text-decoration:none; }
+a:hover { text-decoration:underline; }
+.container { width:min(1180px,94vw); margin:auto; }
+.cover { min-height:100vh; display:grid; place-items:center; padding:48px 0; background:radial-gradient(circle at 20% 10%, rgba(124,141,76,.20), transparent 28%), radial-gradient(circle at 90% 25%, rgba(198,139,44,.18), transparent 22%); }
+.cover-card { position:relative; overflow:hidden; width:min(980px,94vw); padding:60px 52px; background:rgba(255,255,255,.92); border:1px solid var(--line); border-radius:36px; box-shadow:var(--shadow); }
+.cover-card:before,.cover-card:after { content:""; position:absolute; width:260px; height:260px; border-radius:50%; background:rgba(124,141,76,.14); z-index:0; }
+.cover-card:before { top:-90px; left:-70px; } .cover-card:after { bottom:-90px; right:-70px; }
+.cover-content { position:relative; z-index:1; }
+.ministry { font-weight:700; color:#31533e; font-size:1.1rem; }
+.title { font-size:clamp(2.4rem, 6vw, 4.9rem); line-height:1.25; margin:26px 0 14px; color:#0f3d2f; }
+.subtitle { font-size:clamp(1.2rem, 3vw, 2rem); color:#7d4b11; font-weight:700; margin:0 0 24px; }
+.tagline { font-size:1.25rem; max-width:850px; color:#334155; }
+.cover-kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:34px; }
+.kpi { background:var(--soft); border:1px solid #d9e7d9; border-radius:22px; padding:18px 14px; text-align:center; }
+.kpi b { display:block; font-size:2rem; color:#0f766e; line-height:1.2; } .kpi span { display:block; font-weight:700; } .kpi small { color:var(--muted); }
+.sticky-nav { position:sticky; top:0; z-index:10; backdrop-filter:blur(10px); background:rgba(255,255,255,.86); border-bottom:1px solid var(--line); }
+.sticky-nav .container { display:flex; gap:8px; overflow:auto; padding:10px 0; }
+.sticky-nav a { white-space:nowrap; padding:8px 14px; border-radius:999px; background:#f1f5f1; font-weight:700; color:#264536; }
+section { scroll-margin-top:80px; }
+.block { background:var(--paper); border:1px solid var(--line); border-radius:28px; box-shadow:0 6px 22px rgba(18,35,47,.06); padding:34px; margin:28px 0; }
+h2 { font-size:2rem; color:#123e31; margin:0 0 18px; padding-bottom:10px; border-bottom:3px solid #dce9dd; }
+h3 { color:#193f34; font-size:1.45rem; margin:12px 0; }
+h4 { color:#31533e; margin:0 0 8px; }
+.lead { font-size:1.18rem; color:#2e3d48; }
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.note { background:#fff8e8; border:1px solid #f1d99d; border-right:6px solid var(--gold); padding:18px; border-radius:18px; }
+.table-wrap { overflow:auto; border-radius:16px; border:1px solid var(--line); }
+table { width:100%; border-collapse:collapse; background:#fff; }
+th,td { padding:12px 14px; border-bottom:1px solid #e6ece6; vertical-align:top; } th { background:#123e31; color:#fff; font-weight:800; }
+.badge { --c:#0f766e; display:inline-flex; align-items:center; gap:6px; padding:5px 11px; border-radius:999px; background:color-mix(in srgb, var(--c) 12%, #fff); color:var(--c); border:1px solid color-mix(in srgb, var(--c) 25%, #fff); font-weight:800; font-size:.92rem; }
+.photo-count { display:inline-flex; margin-inline-start:8px; padding:4px 10px; border-radius:999px; background:#eef2f6; color:#475569; font-weight:700; font-size:.88rem; }
+.field-box { border:1px solid color-mix(in srgb,var(--c) 24%,#fff); border-right:7px solid var(--c); background:linear-gradient(180deg,#fff, color-mix(in srgb,var(--c) 6%,#fff)); border-radius:24px; padding:24px; margin:18px 0; }
+.field-cols { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.linked-list { list-style:none; padding:0; margin:0; } .linked-list li { padding:9px 0; border-bottom:1px dashed #d7dfd7; } .linked-list span { color:var(--muted); font-size:.9rem; }
+.filterbar { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 24px; }
+.filterbar button { border:1px solid var(--line); background:#fff; border-radius:999px; padding:9px 15px; cursor:pointer; font-weight:800; color:#31533e; }
+.filterbar button.active { background:#123e31; color:#fff; }
+.activities-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+.activity { border:1px solid var(--line); border-radius:24px; background:#fff; padding:20px; box-shadow:0 8px 22px rgba(18,35,47,.06); }
+.activity-head { display:flex; justify-content:space-between; gap:8px; align-items:center; flex-wrap:wrap; }
+.activity h3 { font-size:1.24rem; line-height:1.7; }
+.preview-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; min-height:92px; margin:12px 0; }
+.preview-grid img { width:100%; height:92px; object-fit:cover; border-radius:12px; border:1px solid #e6ece6; }
+.preview-grid .more { display:grid; place-items:center; height:92px; border-radius:12px; background:#edf3ed; color:#31533e; font-weight:900; }
+.jump,.backlink { display:inline-flex; margin-top:10px; padding:9px 14px; border-radius:999px; background:#123e31; color:#fff; font-weight:800; }
+.jump:hover,.backlink:hover { color:#fff; text-decoration:none; background:#0f766e; }
+.impact-bars { display:grid; gap:12px; } .bar-row { display:grid; grid-template-columns:170px 1fr 70px; align-items:center; gap:12px; } .bar { height:18px; background:#edf2ed; border-radius:999px; overflow:hidden; } .bar span { display:block; height:100%; background:linear-gradient(90deg,#7c8d4c,#0f766e); border-radius:999px; }
+.appendix-activity { background:#fff; border:1px solid var(--line); border-radius:26px; padding:24px; margin:26px 0; }
+.appendix-title { display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; border-bottom:1px solid #e6ece6; padding-bottom:12px; margin-bottom:16px; }
+.caption-note { color:#425466; margin-top:0; }
+.photo-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+.photo-card { margin:0; border:1px solid #e5ebe5; border-radius:16px; overflow:hidden; background:#fbfcfb; }
+.photo-card img { width:100%; height:210px; object-fit:cover; display:block; }
+.photo-card figcaption { padding:10px 12px; font-size:.91rem; color:#475569; line-height:1.55; }
+.footer { text-align:center; color:#64748b; padding:40px 0; }
+.print-only { display:none; }
+@media (max-width: 900px) { .cover-kpis,.grid-3,.grid-2,.field-cols,.activities-grid,.photo-grid { grid-template-columns:1fr; } .bar-row { grid-template-columns:1fr; } .cover-card { padding:34px 24px; } .block { padding:24px; } }
+@media print { body { background:#fff; } .sticky-nav,.filterbar,.jump,.backlink { display:none !important; } .block,.activity,.appendix-activity { box-shadow:none; break-inside:avoid; } .photo-grid { grid-template-columns:repeat(2,1fr); } .photo-card img { height:180px; } .cover { min-height:auto; } .print-only { display:block; } a { color:inherit; } }
+
+.logo-wrap { text-align:center; margin-bottom:22px; }
+.logo-wrap img { width:min(360px,70vw); height:auto; display:inline-block; }
+.cover-lines { text-align:center; margin-bottom:20px; }
+.cover-lines .line { font-weight:800; color:#263a2f; font-size:1.18rem; line-height:1.8; }
+.cover-lines .school { color:#123e31; font-size:1.32rem; }
+.role-emphasis { background:#f7fbf6; border:1px solid #dce9dd; border-right:7px solid #356b4f; border-radius:20px; padding:18px; margin:18px 0; }
+.video-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin-top:18px; }
+.video-card { border:1px solid var(--line); border-radius:18px; padding:14px; background:#fff; }
+.video-card video { width:100%; max-height:300px; border-radius:12px; background:#000; display:block; }
+.video-card h3 { font-size:1.05rem; line-height:1.65; margin:10px 0 6px; }
+.video-card .meta { color:var(--muted); font-weight:700; font-size:.92rem; }
+.doc-list { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:18px; }
+.doc-card { border:1px solid var(--line); border-radius:18px; padding:16px; background:#fff; }
+.doc-card a { font-weight:900; }
+@media (max-width: 900px) { .video-grid,.doc-list { grid-template-columns:1fr; } }
+@media print { .video-card video { display:none; } .video-card:after { content:'الفيديو مرفق داخل مجلد assets/videos في نسخة HTML.'; color:#64748b; } }
+
+/* تعديلات تنسيق الغلاف */
+.cover-content { text-align:center; }
+.title, .subtitle, .tagline { text-align:center; margin-left:auto; margin-right:auto; }
+.cover-kpis { justify-content:center; }
+</style>
+</head>
+<body id="top">
+<header class="cover">
+<div class="cover-card">
+<div class="cover-content">
+<div class="logo-wrap"><img alt="شعار دولة فلسطين ووزارة التربية والتعليم العالي" src="assets/brand/palestine_ministry_logo.png"/></div>
+<div class="cover-lines">
+<div class="line">دولة فلسطين</div>
+<div class="line">وزارة التربية والتعليم العالي</div>
+<div class="line">مديرية التربية والتعليم / الخليل</div>
+<div class="line school">مدرسة الحاج إسحق أبو ميالة الأساسية المختلطة</div>
+</div>
+<h1 class="title">تقرير مبادرة</h1>
+<p class="subtitle">«أيدٍ متصافحة.. قلوب متسامحة»</p>
+<p class="tagline">تقرير تحكيمي شامل يوثق التخطيط والتنفيذ والمتابعة وقياس الأثر والأدلة المصورة والمرئية لأنشطة المبادرة، وفق مجالات التحكيم الأربعة: التخطيط، التحصيل الدراسي، العلاقات الاجتماعية، والبيئة المدرسية.</p>
+<div class="cover-kpis">
+<div class="kpi"><b>178</b><span>إجمالي الصور المدرجة</span><small>في ملحق الأدلة</small></div>
+<div class="kpi"><b>24</b><span>فيديو مرفق</span><small>ضمن الأدلة المرئية</small></div>
+<div class="kpi"><b>44%+</b><span>نسبة التحسن الكلية</span><small>بحسب الاستبانة القبلية/البعدية</small></div>
+<div class="kpi"><b>30</b><span>حجم عينة القياس</span><small>طالبًا وطالبة</small></div>
+</div>
+</div>
+</div>
+</header>
+<nav class="sticky-nav"><div class="container"><a href="#summary">الملخص التنفيذي</a><a href="#judging">مواءمة معايير التحكيم</a><a href="#identity">بطاقة المبادرة</a><a href="#roles">أدوار لجنة القيم</a><a href="#method">منهجية التنفيذ</a><a href="#impact">قياس الأثر</a><a href="#activities">الأنشطة والأدلة</a><a href="#sustainability">الاستدامة</a><a href="#appendix">ملحق الأدلة المصورة</a><a href="#media">الأدلة المرئية</a><a href="#documents">مرفقات الاستبانات</a></div></nav>
+<main class="container">
+<section class="block" id="summary">
+<h2>أولًا: الملخص التنفيذي</h2>
+<p class="lead">انطلقت مبادرة «أيدٍ متصافحة… قلوب متسامحة» لمعالجة الحاجة التربوية إلى ترسيخ قيمة التسامح داخل المدرسة، والحد من مظاهر العنف والتنمر وسوء إدارة الخلافات، وتحويل التسامح من شعار عام إلى ممارسة يومية يلمسها الطلبة في الصف، والساحة، والإذاعة، والأنشطة، والعلاقة مع الزملاء والمعلمات وأولياء الأمور.</p>
+<p>اعتمدت المبادرة على خطة تنفيذية متعددة المسارات: تشخيص الواقع من خلال استبانة قبلية، تنفيذ أنشطة صفية ولاصفية، توظيف الإذاعة واللوحات والمطويات، إشراك الإدارة والمرشدة والمعلمات وأولياء الأمور، ثم قياس الأثر من خلال استبانة بعدية وتحليل النتائج. وتبيّن من نتائج القياس انتقال المتوسط الكلي من <b>2.63 من 4</b> إلى <b>3.78 من 4</b>، بنسبة تحسن كلية بلغت <b>44%+</b>. كما ارتفعت استجابة «دائمًا» على مستوى المتوسط الكلي من <b>13%</b> قبل المبادرة إلى <b>78%</b> بعدها.</p>
+<div class="note"><p><b><u>ملاحظة حول طبيعة التقرير التفاعلية</u></b></p>
+<p>
+صُمّم هذا التقرير بصيغة <b>صفحة إلكترونية تفاعلية</b>، بحيث يتيح للقارئ التنقّل بسهولة بين أقسام التقرير من خلال <b>روابط تنقّل داخلية</b>. كما تم ربط الأنشطة الواردة في متن التقرير بملحق <b>الأدلة المصوّرة</b> المرتبط بها، بحيث يمكن الضغط على عنوان النشاط أو صورته للانتقال مباشرة إلى الصور والشواهد الخاصة به في الملحق.
+ويحتوي التقرير كذلك على أدلة مرئية داعمة، تشمل <b>الصور والفيديوهات</b> الموثقة للأنشطة، حيث يمكن <b>تشغيل مقاطع الفيديو مباشرة</b> داخل التقرير الإلكتروني، مما يعزز وضوح التوثيق وسهولة مراجعة الأدلة المرتبطة بتنفيذ المبادرة.
+</p></div>
+</section>
+<section class="block" id="judging">
+<h2>ثانيًا: مواءمة المبادرة مع مجالات التحكيم</h2>
+<p>تم بناء التقرير وفق مؤشرات استبانة تحكيم قيمة التسامح، ولذلك لا تُعرض الأدلة كصور منفصلة فقط، بل كأدلة مرتبطة بمؤشرات تقييم محددة. يوضح هذا القسم كيف يخدم كل مجال من مجالات التحكيم أنشطة المبادرة الموثقة.</p>
+<section class="field-box" style="--c:#0f766e">
+<h3>🧭 مجال التخطيط</h3>
+<div class="field-cols">
+<div><h4>آليات المتابعة والتنفيذ</h4><ol><li>إدراج قيمة التسامح بوضوح في خطة المدرسة السنوية.</li><li>صياغة أهداف إجرائية قابلة للقياس لتعزيز قيمة التسامح.</li><li>تخطيط أنشطة صفية ولاصفية داعمة للقيمة.</li><li>توضيح أدوار لجنة تعزيز القيم في التخطيط والتنفيذ.</li><li>توثيق إجراءات التنفيذ والمتابعة ورقيًا وإلكترونيًا.</li></ol></div>
+<div><h4>الأنشطة الموثقة في هذا المجال</h4><ul class="linked-list"><li><a href="#act-17">جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحد…</a> <span>6 صورة</span></li><li><a href="#act-18">فيديو انطلاق مبادرة أيدٍ متصافحة قلوب متسامحة في المدرسة تضمن التعريف بالتسامح وأهميته و…</a> <span>1 صورة</span></li><li><a href="#act-19">لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</a> <span>34 صورة</span></li></ul></div>
+</div>
+<div class="note" style="margin-top:18px;background:#f4fbf8;border-color:#cfe7dc;border-right-color:#0f766e">
+<h4>إبراز مؤشر أدوار لجنة تعزيز القيم</h4>
+<p>تمت معالجة هذا المؤشر بصورة صريحة من خلال تحديد أدوار الإدارة والمعلمات والمرشدة وفريق المبادرة في التخطيط والتنفيذ والمتابعة. وتظهر الأستاذة <strong>أمامة الترتوري</strong> كعنصر محوري في الربط بين النشاط الميداني والتوثيق التحكيمي، من خلال متابعة تنفيذ الأنشطة، تنظيم الأدلة، وصياغة أثر كل نشاط بما يخدم قيمة التسامح.</p>
+</div>
+</section>
+<section class="field-box" style="--c:#7c3aed">
+<h3>📚 مجال التحصيل الدراسي</h3>
+<div class="field-cols">
+<div><h4>آليات المتابعة والتنفيذ</h4><ol><li>توظيف قيمة التسامح في الممارسات التعليمية داخل الصف.</li><li>مراعاة الفروق الفردية بين الطلبة.</li><li>دعم الطلبة المتعثرين بأساليب تربوية إيجابية قائمة على الفهم والتسامح.</li><li>انعكاس قيمة التسامح على دافعية الطلبة للتعلم وتحسين التحصيل.</li><li>توظيف المنهاج في تعزيز قيمة التسامح في التعليم.</li></ol></div>
+<div><h4>الأنشطة الموثقة في هذا المجال</h4><ul class="linked-list"><li><a href="#act-01">أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</a> <span>8 صورة</span></li><li><a href="#act-02">مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإ…</a> <span>5 صورة</span></li><li><a href="#act-03">نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى ال…</a> <span>4 صورة</span></li></ul></div>
+</div>
+</section>
+<section class="field-box" style="--c:#be123c">
+<h3>🤝 مجال العلاقات الاجتماعية</h3>
+<div class="field-cols">
+<div><h4>آليات المتابعة والتنفيذ</h4><ol><li>تعزيز ثقافة الحوار واحترام الرأي الآخر داخل وخارج الغرفة الصفية.</li><li>إدارة الخلافات والمشكلات السلوكية بأساليب تربوية بعيدة عن العنف والعقاب.</li><li>تعزيز روح التعاون والعمل الجماعي وقبول الاختلاف بين الطلبة.</li><li>تقديم الإدارة والمعلمين نماذج سلوكية إيجابية تعكس قيمة التسامح.</li><li>تفعيل دور المرشد التربوي في برامج إرشادية لترسيخ ثقافة التسامح.</li></ol></div>
+<div><h4>الأنشطة الموثقة في هذا المجال</h4><ul class="linked-list"><li><a href="#act-20">تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متص…</a> <span>2 صورة</span></li><li><a href="#act-21">تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز…</a> <span>3 صورة</span></li><li><a href="#act-22">حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ…</a> <span>2 صورة</span></li><li><a href="#act-23">صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمو…</a> <span>2 صورة</span></li><li><a href="#act-24">فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية…</a> <span>5 صورة</span></li><li><a href="#act-25">فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث ي…</a> <span>5 صورة</span></li><li><a href="#act-26">قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</a> <span>10 صورة</span></li></ul></div>
+</div>
+</section>
+<section class="field-box" style="--c:#b45309">
+<h3>🏫 مجال البيئة المدرسية</h3>
+<div class="field-cols">
+<div><h4>آليات المتابعة والتنفيذ</h4><ol><li>توفير بيئة مدرسية آمنة يشعر فيها الطلبة بالقبول والاحترام.</li><li>خلو البيئة المدرسية من مظاهر العنف والتنمر والتمييز والإقصاء.</li><li>توظيف الإذاعة واللوحات المدرسية في تعزيز التسامح.</li><li>إشراك الطلبة في مبادرات مدرسية داعمة للتسامح.</li><li>التزام العاملين في المدرسة بسلوكيات إيجابية قائمة على الاحترام والتسامح.</li></ol></div>
+<div><h4>الأنشطة الموثقة في هذا المجال</h4><ul class="linked-list"><li><a href="#act-04">أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسا…</a> <span>2 صورة</span></li><li><a href="#act-05">أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</a> <span>12 صورة</span></li><li><a href="#act-06">إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</a> <span>7 صورة</span></li><li><a href="#act-07">بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</a> <span>8 صورة</span></li><li><a href="#act-08">تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تق…</a> <span>3 صورة</span></li><li><a href="#act-09">تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</a> <span>20 صورة</span></li><li><a href="#act-10">ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم ال…</a> <span>2 صورة</span></li><li><a href="#act-11">ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيم…</a> <span>1 صورة</span></li><li><a href="#act-12">عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</a> <span>10 صورة</span></li><li><a href="#act-13">في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</a> <span>13 صورة</span></li><li><a href="#act-14">في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</a> <span>1 صورة</span></li><li><a href="#act-15">مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع…</a> <span>1 صورة</span></li><li><a href="#act-16">مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</a> <span>11 صورة</span></li></ul></div>
+</div>
+</section>
+</section>
+<section class="block" id="identity">
+<h2>ثالثًا: بطاقة المبادرة</h2>
+<div class="grid-2">
+<div>
+<h3>اسم المبادرة</h3>
+<p>مبادرة تعزيز قيمة التسامح بين الطلبة — «أيدٍ متصافحة… قلوب متسامحة».</p>
+<h3>الجهة المنفذة</h3>
+<p>مدرسة الحاج إسحق أبو ميالة الأساسية المختلطة، بإشراف إدارة المدرسة وفريق المبادرة والمرشدة والمعلمات وبمشاركة الطلبة وأولياء الأمور، مع إبراز الدور المحوري للأستاذة أمامة الترتوري في تحويل خطة المبادرة إلى أنشطة تربوية موثقة، وربط الأدلة المصورة والمرئية بآليات المتابعة والتنفيذ.</p>
+<h3>الفئة المستهدفة</h3>
+<p>جميع طلبة المدرسة من الصف التمهيدي حتى الصف التاسع، مع امتداد الأثر إلى العاملات في المدرسة وأولياء الأمور والمجتمع المحلي.</p>
+</div>
+<div>
+<h3>الرؤية</h3>
+<p>بناء بيئة تربوية آمنة وشاملة ترسخ التسامح كنهج حياة، وتعزز الاحترام المتبادل وقبول الآخر، وتدرب الطلبة على حل الخلافات بالحوار والمشاركة الإيجابية.</p>
+<h3>مبررات التنفيذ</h3>
+<p>جاءت المبادرة استجابة للحاجة إلى تعزيز القيم الأخلاقية والسلوكية، ومواجهة العنف والتنمر والخلافات داخل البيئة المدرسية، وربط التعليم الأكاديمي ببناء الشخصية وتنمية السلوك الاجتماعي الإيجابي.</p>
+</div>
+</div>
+</section>
+<section class="block" id="roles">
+<h2>رابعًا: أدوار لجنة تعزيز القيم وفريق المبادرة في التخطيط والتنفيذ</h2>
+<p class="lead">استجابة مباشرة لمعيار التحكيم الذي ينص على ضرورة توضيح أدوار لجنة تعزيز القيم في التخطيط والتنفيذ، يعرض هذا القسم توزيع المسؤوليات داخل المبادرة بوصفها عملًا مؤسسيًا شاركت فيه الإدارة المدرسية والهيئة التدريسية والمرشدة والطلبة وأولياء الأمور. وقد جرى دمج دور كل طرف في التخطيط، التنفيذ، المتابعة، التوثيق، وقياس الأثر.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>الاسم / الجهة</th><th>الوظيفة أو الصفة</th><th>الدور في التخطيط والتنفيذ والمتابعة</th></tr></thead>
+<tbody>
+  <tr>
+    <td>
+      <strong>أسمهان العطاونة</strong>
+    </td>
+    <td>مديرة المدرسة</td>
+    <td>الإشراف العام على المبادرة، اعتماد توجهها التربوي، متابعة سير التنفيذ، دعم توفير البيئة المدرسية المناسبة، وحضور الأنشطة المركزية لضمان ارتباطها بخطة المدرسة ومؤشرات التحكيم.</td></tr><tr>
+      <td><strong>ميسون النجار</strong></td><td>نائب المديرة / معلمة</td><td>المشاركة في وضع الخطة التنفيذية، متابعة التنظيم اليومي، تسهيل التنسيق بين الإدارة وفريق المبادرة، ومساندة تنفيذ الأنشطة بما ينسجم مع الخطة المدرسية.</td></tr>
+      <tr><td><strong>أمامة الترتوري</strong></td><td>معلمة / منسقة الأنشطة والتوثيق</td><td>دور محوري في تحويل المبادرة من خطة مكتوبة إلى أنشطة موثقة؛ شمل تنسيق الأنشطة الصفية واللاصفية، متابعة مشاركة الطلبة، ترتيب الأدلة المصورة والمرئية، وربط كل نشاط بآليات المتابعة والتنفيذ وبالأثر السلوكي المطلوب.</td></tr>
+            <tr><td><strong>أمامة صبايحة</strong></td><td>معلمة / دعم الطلبة</td><td>مساندة إشراك الطلبة وفق احتياجاتهم المختلفة، دعم الأنشطة التي تعزز القبول والاحترام، والمساعدة في ربط قيمة التسامح بممارسات تعليمية دامجة وآمنة.</td></tr>
+            <tr><td><strong>تسنيم النجار</strong></td><td>المرشدة التربوية</td><td>المساهمة في تشخيص واقع قيمة التسامح لدى الطلبة، دعم أنشطة الحوار وحل الخلافات، متابعة السلوكيات الإيجابية، وتقديم ملاحظات تربوية تساعد في قياس أثر المبادرة.</td></tr>
+    </tbody>
+</table>
+</div>
+<div class="grid-3" style="margin-top:18px">
+<div class="note"><h3>التخطيط</h3><p>تحديد المشكلة، صياغة الأهداف، اختيار الأنشطة، وتوزيع المسؤوليات بين الإدارة وفريق المبادرة والمعلمات.</p></div>
+<div class="note"><h3>التنفيذ</h3><p>تفعيل الأنشطة داخل الصفوف والساحة والإذاعة واللوحات، مع إشراك الطلبة والمعلمات وأولياء الأمور بصورة عملية.</p></div>
+<div class="note"><h3>المتابعة والتوثيق</h3><p>جمع الأدلة المصورة والمرئية، تصنيفها حسب مجالات التحكيم، وربط كل نشاط بأثر تربوي واضح؛ وهو جانب برز فيه دور <strong>أمامة الترتوري</strong> بوضوح.</p></div>
+</div>
+</section>
+<section class="block" id="method">
+<h2>خامسًا: منهجية التنفيذ والمتابعة</h2>
+<div class="grid-3">
+<div class="note"><h3>1. التشخيص القبلي</h3><p>تحليل واقع قيمة التسامح لدى الطلبة من خلال استبانة قبلية ورأي المرشدة والمعلمات، وربط السلوك بالقيم والتحصيل.</p></div>
+<div class="note"><h3>2. التدخل التربوي</h3><p>تنفيذ أنشطة متنوعة: إذاعة، مطويات، لوحات، مشاهد تمثيلية، أنشطة صفية، ألعاب تعليمية، تعهد جماعي، وحوارات طلابية.</p></div>
+<div class="note"><h3>3. القياس البعدي</h3><p>إعادة تطبيق الاستبانة وتحليل النتائج حسب المحاور والبنود والجنس، ثم استخلاص مؤشرات التحسن والتوصيات.</p></div>
+</div>
+</section>
+<section class="block" id="impact">
+<h2>سادسًا: قياس الأثر ونتائج المبادرة</h2>
+<p>اعتمد قياس الأثر على استبانة قبلية وبعدية لعينة مكونة من 30 طالبًا وطالبة من الصفوف الأول حتى التاسع. شملت الاستبانة 12 بندًا موزعة على ثلاثة محاور: التسامح مع الآخرين، التسامح في حل النزاعات، والتسامح والبيئة المدرسية.</p>
+<div class="cover-kpis">
+<div class="kpi"><b>51%+</b><span>التسامح مع الآخرين</span><small>2.49 ← 3.77</small></div>
+<div class="kpi"><b>59%+</b><span>حل النزاعات</span><small>2.32 ← 3.69</small></div>
+<div class="kpi"><b>26%+</b><span>البيئة المدرسية</span><small>3.09 ← 3.88</small></div>
+<div class="kpi"><b>44%+</b><span>المتوسط الكلي</span><small>2.63 ← 3.78</small></div>
+</div>
+<h3>أبرز مؤشرات التحسن</h3>
+<div class="impact-bars">
+<div class="bar-row"><b>أسامح من أساء إليّ</b><div class="bar"><span style="width:77%"></span></div><b>77%+</b></div>
+<div class="bar-row"><b>أحل خلافاتي بهدوء</b><div class="bar"><span style="width:61%"></span></div><b>61%+</b></div>
+<div class="bar-row"><b>أعتذر عند خطئي</b><div class="bar"><span style="width:60%"></span></div><b>60%+</b></div>
+<div class="bar-row"><b>أتعاون مع من أختلف معه</b><div class="bar"><span style="width:53%"></span></div><b>53%+</b></div>
+<div class="bar-row"><b>أشارك في حل مشكلات الصف</b><div class="bar"><span style="width:51%"></span></div><b>51%+</b></div>
+</div>
+<p>تدل النتائج على أن المبادرة حققت أثرًا واضحًا في الجوانب الأكثر صعوبة تربويًا، خصوصًا التسامح في مواقف الإساءة وحل الخلافات والاعتذار وضبط السلوك اللفظي. وهذا يعزز قيمة المبادرة لأنها لم تقتصر على الوعي النظري، بل انعكست على مؤشرات سلوكية قابلة للقياس.</p>
+</section>
+<section class="block" id="activities">
+<h2>سادسًا: الأنشطة والأدلة المصورة المرتبطة بها</h2>
+<p>يعرض هذا القسم بطاقات الأنشطة الموثقة. عند الضغط على زر «عرض صور هذا النشاط في الملحق» ينتقل التقرير مباشرة إلى الصور المرتبطة بالنشاط نفسه.</p>
+<div class="filterbar">
+<button class="active" onclick="filterActs('all', this)">كل الأنشطة</button>
+<button onclick="filterActs('planning', this)">مجال التخطيط</button>
+<button onclick="filterActs('academic', this)">التحصيل الدراسي</button>
+<button onclick="filterActs('social', this)">العلاقات الاجتماعية</button>
+<button onclick="filterActs('environment', this)">البيئة المدرسية</button>
+</div>
+<div class="activities-grid" id="activityGrid">
+<article class="activity" data-field="academic" id="act-01">
+<div class="activity-head">
+<span class="badge" style="--c:#7c3aed">📚 مجال التحصيل الدراسي</span>
+<span class="photo-count">8 صورة</span>
+</div>
+<h3>أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة</h3>
+<p>دمج قيمة التسامح في مهام المنهاج وأنشطة التعلم، بما يعزز التعلم التعاوني والدافعية.</p>
+<div class="preview-grid"><img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_018.jpg"/><img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_019.jpg"/><img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_051.jpg"/><img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_065.jpg"/><div class="more">+4</div></div>
+<a class="jump" href="#app-act-01">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="academic" id="act-02">
+<div class="activity-head">
+<span class="badge" style="--c:#7c3aed">📚 مجال التحصيل الدراسي</span>
+<span class="photo-count">5 صورة</span>
+</div>
+<h3>مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين</h3>
+<p>تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="preview-grid"><img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_072.jpg"/><img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_103.jpg"/><img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_124.jpg"/><img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_142.jpg"/><div class="more">+1</div></div>
+<a class="jump" href="#app-act-02">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="academic" id="act-03">
+<div class="activity-head">
+<span class="badge" style="--c:#7c3aed">📚 مجال التحصيل الدراسي</span>
+<span class="photo-count">4 صورة</span>
+</div>
+<h3>نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر</h3>
+<p>نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="preview-grid"><img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_087.jpg"/><img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_110.jpg"/><img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_120.jpg"/><img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_144.jpg"/></div>
+<a class="jump" href="#app-act-03">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-04">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">2 صورة</span>
+</div>
+<h3>أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<p>تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="preview-grid"><img alt="أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_107.jpg"/><img alt="أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_138.jpg"/></div>
+<a class="jump" href="#app-act-04">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-05">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">12 صورة</span>
+</div>
+<h3>أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب</h3>
+<p>تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="preview-grid"><img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_001.jpg"/><img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_010.jpg"/><img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_013.jpg"/><img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_027.jpg"/><div class="more">+8</div></div>
+<a class="jump" href="#app-act-05">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-06">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">7 صورة</span>
+</div>
+<h3>إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة</h3>
+<p>توظيف الإذاعة المدرسية كمنبر تربوي مستمر للتعريف بالمبادرة ونشر رسائل التسامح والمحبة.</p>
+<div class="preview-grid"><img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_041.jpg"/><img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_055.jpg"/><img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_073.jpg"/><img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_112.jpg"/><div class="more">+3</div></div>
+<a class="jump" href="#app-act-06">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-07">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">8 صورة</span>
+</div>
+<h3>بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<p>إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="preview-grid"><img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_008.jpg"/><img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_032.jpg"/><img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_060.jpg"/><img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_067.jpg"/><div class="more">+4</div></div>
+<a class="jump" href="#app-act-07">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-08">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">3 صورة</span>
+</div>
+<h3>تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة</h3>
+<p>إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="preview-grid"><img alt="تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة" loading="lazy" src="assets/thumbs/thumb_006.jpg"/><img alt="تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة" loading="lazy" src="assets/thumbs/thumb_024.jpg"/><img alt="تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة" loading="lazy" src="assets/thumbs/thumb_034.jpg"/></div>
+<a class="jump" href="#app-act-08">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-09">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">20 صورة</span>
+</div>
+<h3>تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع</h3>
+<p>إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="preview-grid"><img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_003.jpg"/><img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_007.jpg"/><img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_033.jpg"/><img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_036.jpg"/><div class="more">+16</div></div>
+<a class="jump" href="#app-act-09">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-10">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">2 صورة</span>
+</div>
+<h3>ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم المحبة والتسامح بين الجميع</h3>
+<p>توظيف الإذاعة المدرسية كمنبر تربوي مستمر للتعريف بالمبادرة ونشر رسائل التسامح والمحبة.</p>
+<div class="preview-grid"><img alt="ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم المحبة والتسامح بين الجميع" loading="lazy" src="assets/thumbs/thumb_053.jpg"/><img alt="ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم المحبة والتسامح بين الجميع" loading="lazy" src="assets/thumbs/thumb_175.jpg"/></div>
+<a class="jump" href="#app-act-10">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-11">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">1 صورة</span>
+</div>
+<h3>ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيمة التسامح باستخدام تقنيات الذكاء الاصطناعي، حيث أبدعن في توظيف التكنولوجيا لإيصال رسائل إنسانية تدعو إلى المحبة والاحترام</h3>
+<p>نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="preview-grid"><img alt="ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيمة التسامح باستخدام تقنيات الذكاء الاصطناعي، حيث أبدعن في توظيف التكنولوجيا لإيصال رسائل إنسانية تدعو إلى المحبة والاحترام" loading="lazy" src="assets/thumbs/thumb_045.jpg"/></div>
+<a class="jump" href="#app-act-11">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-12">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">10 صورة</span>
+</div>
+<h3>عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<p>نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="preview-grid"><img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_012.jpg"/><img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_028.jpg"/><img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_052.jpg"/><img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_063.jpg"/><div class="more">+6</div></div>
+<a class="jump" href="#app-act-12">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-13">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">13 صورة</span>
+</div>
+<h3>في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر</h3>
+<p>إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="preview-grid"><img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_002.jpg"/><img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_038.jpg"/><img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_039.jpg"/><img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_050.jpg"/><div class="more">+9</div></div>
+<a class="jump" href="#app-act-13">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-14">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">1 صورة</span>
+</div>
+<h3>في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اخترنا</h3>
+<p>إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="preview-grid"><img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اخترنا" loading="lazy" src="assets/thumbs/thumb_169.jpg"/></div>
+<a class="jump" href="#app-act-14">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-15">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">1 صورة</span>
+</div>
+<h3>مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع ومناسب لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<p>تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="preview-grid"><img alt="مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع ومناسب لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_078.jpg"/></div>
+<a class="jump" href="#app-act-15">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="environment" id="act-16">
+<div class="activity-head">
+<span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span>
+<span class="photo-count">11 صورة</span>
+</div>
+<h3>مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب</h3>
+<p>إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="preview-grid"><img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_004.jpg"/><img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_037.jpg"/><img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_048.jpg"/><img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_056.jpg"/><div class="more">+7</div></div>
+<a class="jump" href="#app-act-16">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="planning" id="act-17">
+<div class="activity-head">
+<span class="badge" style="--c:#0f766e">🧭 مجال التخطيط</span>
+<span class="photo-count">6 صورة</span>
+</div>
+<h3>جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع</h3>
+<p>متابعة قيادية مباشرة من إدارة المدرسة للتعريف بالمبادرة وتحفيز الطلبة والمعلمات على المشاركة.</p>
+<div class="preview-grid"><img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_014.jpg"/><img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_025.jpg"/><img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_046.jpg"/><img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_074.jpg"/><div class="more">+2</div></div>
+<a class="jump" href="#app-act-17">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="planning" id="act-18">
+<div class="activity-head">
+<span class="badge" style="--c:#0f766e">🧭 مجال التخطيط</span>
+<span class="photo-count">1 صورة</span>
+</div>
+<h3>فيديو انطلاق مبادرة أيدٍ متصافحة قلوب متسامحة في المدرسة تضمن التعريف بالتسامح وأهميته وصور عنه والتعريف ببصمة التسامح وفريق التسامح تمهيدا لتنفيذ لوحة يشارك فيها جميع طلبة المدرسة ببصماتهم</h3>
+<p>نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="preview-grid"><img alt="فيديو انطلاق مبادرة أيدٍ متصافحة قلوب متسامحة في المدرسة تضمن التعريف بالتسامح وأهميته وصور عنه والتعريف ببصمة التسامح وفريق التسامح تمهيدا لتنفيذ لوحة يشارك فيها جميع طلبة المدرسة ببصماتهم" loading="lazy" src="assets/thumbs/thumb_054.jpg"/></div>
+<a class="jump" href="#app-act-18">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="planning" id="act-19">
+<div class="activity-head">
+<span class="badge" style="--c:#0f766e">🧭 مجال التخطيط</span>
+<span class="photo-count">34 صورة</span>
+</div>
+<h3>لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<p>نشاط إطلاق وتوثيق تعهّد جماعي شارك فيه الطلبة والإدارة والمعلمات، ويحوّل قيمة التسامح إلى التزام مرئي داخل البيئة المدرسية.</p>
+<div class="preview-grid"><img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_009.jpg"/><img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_015.jpg"/><img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_016.jpg"/><img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_017.jpg"/><div class="more">+30</div></div>
+<a class="jump" href="#app-act-19">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="social" id="act-20">
+<div class="activity-head">
+<span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span>
+<span class="photo-count">2 صورة</span>
+</div>
+<h3>تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<p>آلية تشاركية لحل المشكلات؛ يقدّم الطلبة حلولًا للنزاعات ويتم تكريم أفضل الحلول لتعزيز السلوك الإيجابي.</p>
+<div class="preview-grid"><img alt="تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_077.jpg"/><img alt="تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_095.jpg"/></div>
+<a class="jump" href="#app-act-20">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="social" id="act-21">
+<div class="activity-head">
+<span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span>
+<span class="photo-count">3 صورة</span>
+</div>
+<h3>تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة</h3>
+<p>استخدام الدراما التربوية لتجسيد مواقف حياتية توضّح معنى التسامح وحل الخلافات بالحوار.</p>
+<div class="preview-grid"><img alt="تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة" loading="lazy" src="assets/thumbs/thumb_061.jpg"/><img alt="تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة" loading="lazy" src="assets/thumbs/thumb_105.jpg"/><img alt="تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة" loading="lazy" src="assets/thumbs/thumb_123.jpg"/></div>
+<a class="jump" href="#app-act-21">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="social" id="act-22">
+<div class="activity-head">
+<span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span>
+<span class="photo-count">2 صورة</span>
+</div>
+<h3>حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<p>تدريب الطلبة على التعبير واحترام الرأي الآخر من خلال حوار موجّه حول قيمة التسامح.</p>
+<div class="preview-grid"><img alt="حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_166.jpg"/><img alt="حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_167.jpg"/></div>
+<a class="jump" href="#app-act-22">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="social" id="act-23">
+<div class="activity-head">
+<span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span>
+<span class="photo-count">2 صورة</span>
+</div>
+<h3>صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمواقف المعروضة ويتم اختيار أفضل الحلول وتكريم أصحابها في الإذاعة المدرسية</h3>
+<p>توظيف الإذاعة المدرسية كمنبر تربوي مستمر للتعريف بالمبادرة ونشر رسائل التسامح والمحبة.</p>
+<div class="preview-grid"><img alt="صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمواقف المعروضة ويتم اختيار أفضل الحلول وتكريم أصحابها في الإذاعة المدرسية" loading="lazy" src="assets/thumbs/thumb_096.jpg"/><img alt="صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمواقف المعروضة ويتم اختيار أفضل الحلول وتكريم أصحابها في الإذاعة المدرسية" loading="lazy" src="assets/thumbs/thumb_117.jpg"/></div>
+<a class="jump" href="#app-act-23">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="social" id="act-24">
+<div class="activity-head">
+<span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span>
+<span class="photo-count">5 صورة</span>
+</div>
+<h3>فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا.</h3>
+<p>نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="preview-grid"><img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_005.jpg"/><img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_035.jpg"/><img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_058.jpg"/><img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_069.jpg"/><div class="more">+1</div></div>
+<a class="jump" href="#app-act-24">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="social" id="act-25">
+<div class="activity-head">
+<span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span>
+<span class="photo-count">5 صورة</span>
+</div>
+<h3>فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع</h3>
+<p>آلية تشاركية لحل المشكلات؛ يقدّم الطلبة حلولًا للنزاعات ويتم تكريم أفضل الحلول لتعزيز السلوك الإيجابي.</p>
+<div class="preview-grid"><img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_108.jpg"/><img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_121.jpg"/><img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_143.jpg"/><img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_151.jpg"/><div class="more">+1</div></div>
+<a class="jump" href="#app-act-25">عرض صور هذا النشاط في الملحق ←</a>
+</article>
+<article class="activity" data-field="social" id="act-26">
+<div class="activity-head">
+<span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span>
+<span class="photo-count">10 صورة</span>
+</div>
+<h3>قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات</h3>
+<p>تعزيز الشراكة مع الأسرة والمجتمع المحلي لدعم رسائل المبادرة ونقل أثرها إلى خارج المدرسة.</p>
+<div class="preview-grid"><img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_011.jpg"/><img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_047.jpg"/><img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_083.jpg"/><img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_093.jpg"/><div class="more">+6</div></div>
+<a class="jump" href="#app-act-26">عرض صور هذا النشاط في الملحق ←</a>
+</article></div>
+</section>
+<section class="block" id="sustainability">
+<h2>ثامنًا: الاستدامة والتطوير</h2>
+<p>تظهر قوة المبادرة في قابليتها للاستمرار؛ فهي لا تعتمد على فعالية واحدة، بل على منظومة متكاملة من الإذاعة واللوحات والأنشطة الصفية والتدخلات الإرشادية والمشاركة الطلابية. ولضمان استدامة الأثر، يقترح التقرير تثبيت الإجراءات الآتية:</p>
+<ol>
+<li>إدماج قيمة التسامح في الخطة السنوية للمدرسة وفي أنشطة الصفوف المختلفة.</li>
+<li>استمرار صندوق «أيدٍ متصافحة قلوب متسامحة» بوصفه قناة طلابية لحل الخلافات واقتراح الحلول.</li>
+<li>اختيار «نجم/نجمة التسامح» أسبوعيًا في الإذاعة المدرسية وربطه بسلوك حقيقي موثق.</li>
+<li>تحديث اللوحات والمطويات دوريًا بمشاركات الطلبة، حتى لا تبقى المواد البصرية ثابتة أو شكلية.</li>
+<li>إجراء قياس قصير كل فصل دراسي لمتابعة استمرار التحسن في السلوك والعلاقات المدرسية.</li>
+<li>توسيع مشاركة أولياء الأمور من خلال لقاءات قصيرة ورسائل منزلية تعزز السلوك نفسه داخل الأسرة.</li>
+</ol>
+</section>
+<section class="block" id="conclusion">
+<h2>ثامنًا: الخلاصة العامة</h2>
+<p>تقدم مبادرة «أيدٍ متصافحة… قلوب متسامحة» نموذجًا عمليًا لتحويل قيمة التسامح إلى ممارسة مدرسية قابلة للتخطيط والتنفيذ والقياس. فقد جمعت بين التشخيص، والأنشطة التفاعلية، والتوثيق، والشراكة، والقياس القبلي والبعدي. كما أن تنوع الأدلة المصورة يعكس انتقال المبادرة عبر مسارات متعددة: الصف، الإذاعة، الساحة، اللوحات، الأنشطة الفنية، الشراكة مع الأسرة، وحل المشكلات الطلابية.</p>
+<p>وعليه، فإن المبادرة لا تُعرض كتجميع لأنشطة منفصلة، بل كبرنامج تربوي متكامل يخدم مجالات التحكيم الأربعة، ويقدم دليلًا كميًا وبصريًا على أثرها في ترسيخ ثقافة التسامح داخل المدرسة.</p>
+</section>
+<section class="block" id="appendix">
+<h2>تاسعًا: ملحق الأدلة المصورة</h2>
+<p>تضم الصفحات الآتية جميع الصور المصنفة حسب النشاط. يمكن فتح أي صورة بحجم أكبر بالضغط عليها.</p>
+<section class="appendix-activity" id="app-act-01">
+<div class="appendix-title">
+<h3>1. أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة</h3>
+<div><span class="badge" style="--c:#7c3aed">📚 مجال التحصيل الدراسي</span><span class="photo-count">8 صورة</span></div>
+</div>
+<p class="caption-note">دمج قيمة التسامح في مهام المنهاج وأنشطة التعلم، بما يعزز التعلم التعاوني والدافعية.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-018">
+<a href="assets/images/image_018.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_018.jpg"/>
+</a>
+<figcaption>دليل مصور 1.1 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-019">
+<a href="assets/images/image_019.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_019.jpg"/>
+</a>
+<figcaption>دليل مصور 1.2 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-051">
+<a href="assets/images/image_051.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_051.jpg"/>
+</a>
+<figcaption>دليل مصور 1.3 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-065">
+<a href="assets/images/image_065.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_065.jpg"/>
+</a>
+<figcaption>دليل مصور 1.4 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-075">
+<a href="assets/images/image_075.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_075.jpg"/>
+</a>
+<figcaption>دليل مصور 1.5 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-088">
+<a href="assets/images/image_088.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_088.jpg"/>
+</a>
+<figcaption>دليل مصور 1.6 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-132">
+<a href="assets/images/image_132.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_132.jpg"/>
+</a>
+<figcaption>دليل مصور 1.7 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-137">
+<a href="assets/images/image_137.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يعزز قيم المحبة والتعاون والتسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_137.jpg"/>
+</a>
+<figcaption>دليل مصور 1.8 — أنشطة وألعاب تعليمية ضمن المنهاج مرتبطة بقيمة التسامح تضمنت مهاما تفاعلية وبازل هادفا يع…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-01">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-02">
+<div class="appendix-title">
+<h3>2. مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين</h3>
+<div><span class="badge" style="--c:#7c3aed">📚 مجال التحصيل الدراسي</span><span class="photo-count">5 صورة</span></div>
+</div>
+<p class="caption-note">تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-072">
+<a href="assets/images/image_072.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_072.jpg"/>
+</a>
+<figcaption>دليل مصور 2.1 — مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإ…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-103">
+<a href="assets/images/image_103.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_103.jpg"/>
+</a>
+<figcaption>دليل مصور 2.2 — مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإ…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-124">
+<a href="assets/images/image_124.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_124.jpg"/>
+</a>
+<figcaption>دليل مصور 2.3 — مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإ…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-142">
+<a href="assets/images/image_142.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_142.jpg"/>
+</a>
+<figcaption>دليل مصور 2.4 — مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإ…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-176">
+<a href="assets/images/image_176.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإيجابي وترسيخ قيمة التسامح بين" loading="lazy" src="assets/thumbs/thumb_176.jpg"/>
+</a>
+<figcaption>دليل مصور 2.5 — مهام تعليمية وأوراق عمل مرتبطة بقيمة التسامح تضمنت أنشطة تفاعلية هادفة لتعزيز السلوك الإ…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-02">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-03">
+<div class="appendix-title">
+<h3>3. نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر</h3>
+<div><span class="badge" style="--c:#7c3aed">📚 مجال التحصيل الدراسي</span><span class="photo-count">4 صورة</span></div>
+</div>
+<p class="caption-note">نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-087">
+<a href="assets/images/image_087.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_087.jpg"/>
+</a>
+<figcaption>دليل مصور 3.1 — نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-110">
+<a href="assets/images/image_110.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_110.jpg"/>
+</a>
+<figcaption>دليل مصور 3.2 — نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-120">
+<a href="assets/images/image_120.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_120.jpg"/>
+</a>
+<figcaption>دليل مصور 3.3 — نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-144">
+<a href="assets/images/image_144.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر" loading="lazy" src="assets/thumbs/thumb_144.jpg"/>
+</a>
+<figcaption>دليل مصور 3.4 — نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى ال…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-03">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-04">
+<div class="appendix-title">
+<h3>4. أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">2 صورة</span></div>
+</div>
+<p class="caption-note">تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-107">
+<a href="assets/images/image_107.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_107.jpg"/>
+</a>
+<figcaption>دليل مصور 4.1 — أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسا…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-138">
+<a href="assets/images/image_138.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_138.jpg"/>
+</a>
+<figcaption>دليل مصور 4.2 — أنشطة تفاعلية نفذتها معلمات الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسا…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-04">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-05">
+<div class="appendix-title">
+<h3>5. أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">12 صورة</span></div>
+</div>
+<p class="caption-note">تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-001">
+<a href="assets/images/image_001.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_001.jpg"/>
+</a>
+<figcaption>دليل مصور 5.1 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-010">
+<a href="assets/images/image_010.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_010.jpg"/>
+</a>
+<figcaption>دليل مصور 5.2 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-013">
+<a href="assets/images/image_013.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_013.jpg"/>
+</a>
+<figcaption>دليل مصور 5.3 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-027">
+<a href="assets/images/image_027.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_027.jpg"/>
+</a>
+<figcaption>دليل مصور 5.4 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-030">
+<a href="assets/images/image_030.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_030.jpg"/>
+</a>
+<figcaption>دليل مصور 5.5 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-031">
+<a href="assets/images/image_031.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_031.jpg"/>
+</a>
+<figcaption>دليل مصور 5.6 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-040">
+<a href="assets/images/image_040.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_040.jpg"/>
+</a>
+<figcaption>دليل مصور 5.7 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-043">
+<a href="assets/images/image_043.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_043.jpg"/>
+</a>
+<figcaption>دليل مصور 5.8 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-086">
+<a href="assets/images/image_086.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_086.jpg"/>
+</a>
+<figcaption>دليل مصور 5.9 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-139">
+<a href="assets/images/image_139.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_139.jpg"/>
+</a>
+<figcaption>دليل مصور 5.10 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-159">
+<a href="assets/images/image_159.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_159.jpg"/>
+</a>
+<figcaption>دليل مصور 5.11 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-160">
+<a href="assets/images/image_160.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأساليب ممتعة ومناسبة لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_160.jpg"/>
+</a>
+<figcaption>دليل مصور 5.12 — أنشطة تفاعلية نفذتها معلمة الصف التمهيدي للتعريف بقيمة التسامح وتعزيزها لدى الطلبة بأسال…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-05">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-06">
+<div class="appendix-title">
+<h3>6. إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">7 صورة</span></div>
+</div>
+<p class="caption-note">توظيف الإذاعة المدرسية كمنبر تربوي مستمر للتعريف بالمبادرة ونشر رسائل التسامح والمحبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-041">
+<a href="assets/images/image_041.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_041.jpg"/>
+</a>
+<figcaption>دليل مصور 6.1 — إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-055">
+<a href="assets/images/image_055.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_055.jpg"/>
+</a>
+<figcaption>دليل مصور 6.2 — إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-073">
+<a href="assets/images/image_073.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_073.jpg"/>
+</a>
+<figcaption>دليل مصور 6.3 — إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-112">
+<a href="assets/images/image_112.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_112.jpg"/>
+</a>
+<figcaption>دليل مصور 6.4 — إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-116">
+<a href="assets/images/image_116.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_116.jpg"/>
+</a>
+<figcaption>دليل مصور 6.5 — إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-147">
+<a href="assets/images/image_147.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_147.jpg"/>
+</a>
+<figcaption>دليل مصور 6.6 — إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-171">
+<a href="assets/images/image_171.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف بلوحة بصمة التسامح بين الطلبة" loading="lazy" src="assets/thumbs/thumb_171.jpg"/>
+</a>
+<figcaption>دليل مصور 6.7 — إذاعة مدرسية للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة ونشر قيم التسامح والمحبة والتعريف…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-06">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-07">
+<div class="appendix-title">
+<h3>7. بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">8 صورة</span></div>
+</div>
+<p class="caption-note">إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-008">
+<a href="assets/images/image_008.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_008.jpg"/>
+</a>
+<figcaption>دليل مصور 7.1 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-032">
+<a href="assets/images/image_032.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_032.jpg"/>
+</a>
+<figcaption>دليل مصور 7.2 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-060">
+<a href="assets/images/image_060.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_060.jpg"/>
+</a>
+<figcaption>دليل مصور 7.3 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-067">
+<a href="assets/images/image_067.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_067.jpg"/>
+</a>
+<figcaption>دليل مصور 7.4 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-079">
+<a href="assets/images/image_079.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_079.jpg"/>
+</a>
+<figcaption>دليل مصور 7.5 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-101">
+<a href="assets/images/image_101.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_101.jpg"/>
+</a>
+<figcaption>دليل مصور 7.6 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-127">
+<a href="assets/images/image_127.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_127.jpg"/>
+</a>
+<figcaption>دليل مصور 7.7 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-150">
+<a href="assets/images/image_150.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم المحبة والاحترام والتسامح بينهن ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_150.jpg"/>
+</a>
+<figcaption>دليل مصور 7.8 — بوسترات توعوية عن قيمة التسامح أعدتها المرشدة المدرسية بهدف توعية الطالبات وتعزيز قيم ال…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-07">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-08">
+<div class="appendix-title">
+<h3>8. تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">3 صورة</span></div>
+</div>
+<p class="caption-note">إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-006">
+<a href="assets/images/image_006.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة" loading="lazy" src="assets/thumbs/thumb_006.jpg"/>
+</a>
+<figcaption>دليل مصور 8.1 — تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تق…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-024">
+<a href="assets/images/image_024.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة" loading="lazy" src="assets/thumbs/thumb_024.jpg"/>
+</a>
+<figcaption>دليل مصور 8.2 — تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تق…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-034">
+<a href="assets/images/image_034.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تقديم عرض عن التسامح في الإذاعة المدرسية ثم إلصاق اللوحة ضمن فعاليات المبادرة" loading="lazy" src="assets/thumbs/thumb_034.jpg"/>
+</a>
+<figcaption>دليل مصور 8.3 — تم إعداد لوحة فنية عن التسامح تضمنت ورودا تحمل عبارات جميلة عن التسامح والمحبة كما تم تق…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-08">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-09">
+<div class="appendix-title">
+<h3>9. تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">20 صورة</span></div>
+</div>
+<p class="caption-note">إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-003">
+<a href="assets/images/image_003.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_003.jpg"/>
+</a>
+<figcaption>دليل مصور 9.1 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-007">
+<a href="assets/images/image_007.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_007.jpg"/>
+</a>
+<figcaption>دليل مصور 9.2 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-033">
+<a href="assets/images/image_033.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_033.jpg"/>
+</a>
+<figcaption>دليل مصور 9.3 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-036">
+<a href="assets/images/image_036.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_036.jpg"/>
+</a>
+<figcaption>دليل مصور 9.4 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-044">
+<a href="assets/images/image_044.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_044.jpg"/>
+</a>
+<figcaption>دليل مصور 9.5 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-059">
+<a href="assets/images/image_059.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_059.jpg"/>
+</a>
+<figcaption>دليل مصور 9.6 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-068">
+<a href="assets/images/image_068.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_068.jpg"/>
+</a>
+<figcaption>دليل مصور 9.7 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-089">
+<a href="assets/images/image_089.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_089.jpg"/>
+</a>
+<figcaption>دليل مصور 9.8 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-102">
+<a href="assets/images/image_102.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_102.jpg"/>
+</a>
+<figcaption>دليل مصور 9.9 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-104">
+<a href="assets/images/image_104.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_104.jpg"/>
+</a>
+<figcaption>دليل مصور 9.10 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-111">
+<a href="assets/images/image_111.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_111.jpg"/>
+</a>
+<figcaption>دليل مصور 9.11 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-119">
+<a href="assets/images/image_119.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_119.jpg"/>
+</a>
+<figcaption>دليل مصور 9.12 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-126">
+<a href="assets/images/image_126.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_126.jpg"/>
+</a>
+<figcaption>دليل مصور 9.13 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-136">
+<a href="assets/images/image_136.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_136.jpg"/>
+</a>
+<figcaption>دليل مصور 9.14 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-141">
+<a href="assets/images/image_141.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_141.jpg"/>
+</a>
+<figcaption>دليل مصور 9.15 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-145">
+<a href="assets/images/image_145.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_145.jpg"/>
+</a>
+<figcaption>دليل مصور 9.16 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-155">
+<a href="assets/images/image_155.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_155.jpg"/>
+</a>
+<figcaption>دليل مصور 9.17 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-163">
+<a href="assets/images/image_163.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_163.jpg"/>
+</a>
+<figcaption>دليل مصور 9.18 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-173">
+<a href="assets/images/image_173.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_173.jpg"/>
+</a>
+<figcaption>دليل مصور 9.19 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-177">
+<a href="assets/images/image_177.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع" loading="lazy" src="assets/thumbs/thumb_177.jpg"/>
+</a>
+<figcaption>دليل مصور 9.20 — تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباع…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-09">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-10">
+<div class="appendix-title">
+<h3>10. ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم المحبة والتسامح بين الجميع</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">2 صورة</span></div>
+</div>
+<p class="caption-note">توظيف الإذاعة المدرسية كمنبر تربوي مستمر للتعريف بالمبادرة ونشر رسائل التسامح والمحبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-053">
+<a href="assets/images/image_053.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم المحبة والتسامح بين الجميع" loading="lazy" src="assets/thumbs/thumb_053.jpg"/>
+</a>
+<figcaption>دليل مصور 10.1 — ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-175">
+<a href="assets/images/image_175.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم المحبة والتسامح بين الجميع" loading="lazy" src="assets/thumbs/thumb_175.jpg"/>
+</a>
+<figcaption>دليل مصور 10.2 — ضمن الإذاعة المدرسية قدمت الطالبات عرضا مميزا لعبارات التسامح على ورود جميلة لنشر قيم ال…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-10">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-11">
+<div class="appendix-title">
+<h3>11. ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيمة التسامح باستخدام تقنيات الذكاء الاصطناعي، حيث أبدعن في توظيف التكنولوجيا لإيصال رسائل إنسانية تدعو إلى المحبة والاحترام</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">1 صورة</span></div>
+</div>
+<p class="caption-note">نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-045">
+<a href="assets/images/image_045.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيمة التسامح باستخدام تقنيات الذكاء الاصطناعي، حيث أبدعن في توظيف التكنولوجيا لإيصال رسائل إنسانية تدعو إلى المحبة والاحترام" loading="lazy" src="assets/thumbs/thumb_045.jpg"/>
+</a>
+<figcaption>دليل مصور 11.1 — ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيم…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-11">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-12">
+<div class="appendix-title">
+<h3>12. عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">10 صورة</span></div>
+</div>
+<p class="caption-note">نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-012">
+<a href="assets/images/image_012.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_012.jpg"/>
+</a>
+<figcaption>دليل مصور 12.1 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-028">
+<a href="assets/images/image_028.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_028.jpg"/>
+</a>
+<figcaption>دليل مصور 12.2 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-052">
+<a href="assets/images/image_052.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_052.jpg"/>
+</a>
+<figcaption>دليل مصور 12.3 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-063">
+<a href="assets/images/image_063.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_063.jpg"/>
+</a>
+<figcaption>دليل مصور 12.4 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-064">
+<a href="assets/images/image_064.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_064.jpg"/>
+</a>
+<figcaption>دليل مصور 12.5 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-076">
+<a href="assets/images/image_076.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_076.jpg"/>
+</a>
+<figcaption>دليل مصور 12.6 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-099">
+<a href="assets/images/image_099.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_099.jpg"/>
+</a>
+<figcaption>دليل مصور 12.7 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-115">
+<a href="assets/images/image_115.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_115.jpg"/>
+</a>
+<figcaption>دليل مصور 12.8 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-125">
+<a href="assets/images/image_125.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_125.jpg"/>
+</a>
+<figcaption>دليل مصور 12.9 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-129">
+<a href="assets/images/image_129.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_129.jpg"/>
+</a>
+<figcaption>دليل مصور 12.10 — عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة ال…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-12">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-13">
+<div class="appendix-title">
+<h3>13. في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">13 صورة</span></div>
+</div>
+<p class="caption-note">إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-002">
+<a href="assets/images/image_002.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_002.jpg"/>
+</a>
+<figcaption>دليل مصور 13.1 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-038">
+<a href="assets/images/image_038.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_038.jpg"/>
+</a>
+<figcaption>دليل مصور 13.2 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-039">
+<a href="assets/images/image_039.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_039.jpg"/>
+</a>
+<figcaption>دليل مصور 13.3 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-050">
+<a href="assets/images/image_050.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_050.jpg"/>
+</a>
+<figcaption>دليل مصور 13.4 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-080">
+<a href="assets/images/image_080.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_080.jpg"/>
+</a>
+<figcaption>دليل مصور 13.5 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-090">
+<a href="assets/images/image_090.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_090.jpg"/>
+</a>
+<figcaption>دليل مصور 13.6 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-106">
+<a href="assets/images/image_106.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_106.jpg"/>
+</a>
+<figcaption>دليل مصور 13.7 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-122">
+<a href="assets/images/image_122.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_122.jpg"/>
+</a>
+<figcaption>دليل مصور 13.8 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-135">
+<a href="assets/images/image_135.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_135.jpg"/>
+</a>
+<figcaption>دليل مصور 13.9 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-149">
+<a href="assets/images/image_149.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_149.jpg"/>
+</a>
+<figcaption>دليل مصور 13.10 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-152">
+<a href="assets/images/image_152.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_152.jpg"/>
+</a>
+<figcaption>دليل مصور 13.11 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-168">
+<a href="assets/images/image_168.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_168.jpg"/>
+</a>
+<figcaption>دليل مصور 13.12 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-170">
+<a href="assets/images/image_170.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اختر" loading="lazy" src="assets/thumbs/thumb_170.jpg"/>
+</a>
+<figcaption>دليل مصور 13.13 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-13">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-14">
+<div class="appendix-title">
+<h3>14. في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اخترنا</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">1 صورة</span></div>
+</div>
+<p class="caption-note">إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-169">
+<a href="assets/images/image_169.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع في تدوين عبارات ملهمة تنبض بالسلام والصفح وختاما لهذه المبادرة جمعت هذه الكلمات الرقيقة لتشكل لوحة فنية جدارية آسرة اخترنا" loading="lazy" src="assets/thumbs/thumb_169.jpg"/>
+</a>
+<figcaption>دليل مصور 14.1 — في لفتة تجسد قيم الإخاء والتسامح شاركت طالباتنا المبدعات من الصف الخامس إلى الصف التاسع…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-14">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-15">
+<div class="appendix-title">
+<h3>15. مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع ومناسب لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">1 صورة</span></div>
+</div>
+<p class="caption-note">تطبيق أنشطة تعلم مبكر مناسبة لعمر الطلبة، تربط مفهوم التسامح باللعب والتفاعل والتعبير.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-078">
+<a href="assets/images/image_078.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع ومناسب لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_078.jpg"/>
+</a>
+<figcaption>دليل مصور 15.1 — مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-15">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-16">
+<div class="appendix-title">
+<h3>16. مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب</h3>
+<div><span class="badge" style="--c:#b45309">🏫 مجال البيئة المدرسية</span><span class="photo-count">11 صورة</span></div>
+</div>
+<p class="caption-note">إنتاج ونشر مواد بصرية وتوعوية داخل المدرسة لترسيخ قيمة التسامح في الفضاء اليومي للطلبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-004">
+<a href="assets/images/image_004.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_004.jpg"/>
+</a>
+<figcaption>دليل مصور 16.1 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-037">
+<a href="assets/images/image_037.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_037.jpg"/>
+</a>
+<figcaption>دليل مصور 16.2 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-048">
+<a href="assets/images/image_048.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_048.jpg"/>
+</a>
+<figcaption>دليل مصور 16.3 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-056">
+<a href="assets/images/image_056.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_056.jpg"/>
+</a>
+<figcaption>دليل مصور 16.4 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-071">
+<a href="assets/images/image_071.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_071.jpg"/>
+</a>
+<figcaption>دليل مصور 16.5 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-082">
+<a href="assets/images/image_082.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_082.jpg"/>
+</a>
+<figcaption>دليل مصور 16.6 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-109">
+<a href="assets/images/image_109.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_109.jpg"/>
+</a>
+<figcaption>دليل مصور 16.7 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-118">
+<a href="assets/images/image_118.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_118.jpg"/>
+</a>
+<figcaption>دليل مصور 16.8 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-156">
+<a href="assets/images/image_156.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_156.jpg"/>
+</a>
+<figcaption>دليل مصور 16.9 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-158">
+<a href="assets/images/image_158.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_158.jpg"/>
+</a>
+<figcaption>دليل مصور 16.10 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-161">
+<a href="assets/images/image_161.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على جدران المدرسة كمجلة حائط ضمن مبادرة أيدٍ متصافحة قلوب" loading="lazy" src="assets/thumbs/thumb_161.jpg"/>
+</a>
+<figcaption>دليل مصور 16.11 — مطويات عن التسامح وأهميته أعدتها الطالبات بإشراف معلمة التربية الإسلامية وتم عرضها على ج…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-16">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-17">
+<div class="appendix-title">
+<h3>17. جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع</h3>
+<div><span class="badge" style="--c:#0f766e">🧭 مجال التخطيط</span><span class="photo-count">6 صورة</span></div>
+</div>
+<p class="caption-note">متابعة قيادية مباشرة من إدارة المدرسة للتعريف بالمبادرة وتحفيز الطلبة والمعلمات على المشاركة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-014">
+<a href="assets/images/image_014.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_014.jpg"/>
+</a>
+<figcaption>دليل مصور 17.1 — جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحد…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-025">
+<a href="assets/images/image_025.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_025.jpg"/>
+</a>
+<figcaption>دليل مصور 17.2 — جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحد…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-046">
+<a href="assets/images/image_046.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_046.jpg"/>
+</a>
+<figcaption>دليل مصور 17.3 — جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحد…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-074">
+<a href="assets/images/image_074.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_074.jpg"/>
+</a>
+<figcaption>دليل مصور 17.4 — جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحد…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-084">
+<a href="assets/images/image_084.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_084.jpg"/>
+</a>
+<figcaption>دليل مصور 17.5 — جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحد…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-094">
+<a href="assets/images/image_094.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحديث مع الطلبة والمعلمات عن أهمية التسامح ونشر القيم الإيجابية بين الجميع" loading="lazy" src="assets/thumbs/thumb_094.jpg"/>
+</a>
+<figcaption>دليل مصور 17.6 — جولة صفية لمديرة المدرسة في صفوف المدرسة للتعريف بمبادرة أيدٍ متصافحة قلوب متسامحة والحد…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-17">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-18">
+<div class="appendix-title">
+<h3>18. فيديو انطلاق مبادرة أيدٍ متصافحة قلوب متسامحة في المدرسة تضمن التعريف بالتسامح وأهميته وصور عنه والتعريف ببصمة التسامح وفريق التسامح تمهيدا لتنفيذ لوحة يشارك فيها جميع طلبة المدرسة ببصماتهم</h3>
+<div><span class="badge" style="--c:#0f766e">🧭 مجال التخطيط</span><span class="photo-count">1 صورة</span></div>
+</div>
+<p class="caption-note">نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-054">
+<a href="assets/images/image_054.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فيديو انطلاق مبادرة أيدٍ متصافحة قلوب متسامحة في المدرسة تضمن التعريف بالتسامح وأهميته وصور عنه والتعريف ببصمة التسامح وفريق التسامح تمهيدا لتنفيذ لوحة يشارك فيها جميع طلبة المدرسة ببصماتهم" loading="lazy" src="assets/thumbs/thumb_054.jpg"/>
+</a>
+<figcaption>دليل مصور 18.1 — فيديو انطلاق مبادرة أيدٍ متصافحة قلوب متسامحة في المدرسة تضمن التعريف بالتسامح وأهميته و…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-18">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-19">
+<div class="appendix-title">
+<h3>19. لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div><span class="badge" style="--c:#0f766e">🧭 مجال التخطيط</span><span class="photo-count">34 صورة</span></div>
+</div>
+<p class="caption-note">نشاط إطلاق وتوثيق تعهّد جماعي شارك فيه الطلبة والإدارة والمعلمات، ويحوّل قيمة التسامح إلى التزام مرئي داخل البيئة المدرسية.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-009">
+<a href="assets/images/image_009.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_009.jpg"/>
+</a>
+<figcaption>دليل مصور 19.1 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-015">
+<a href="assets/images/image_015.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_015.jpg"/>
+</a>
+<figcaption>دليل مصور 19.2 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-016">
+<a href="assets/images/image_016.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_016.jpg"/>
+</a>
+<figcaption>دليل مصور 19.3 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-017">
+<a href="assets/images/image_017.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_017.jpg"/>
+</a>
+<figcaption>دليل مصور 19.4 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-020">
+<a href="assets/images/image_020.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_020.jpg"/>
+</a>
+<figcaption>دليل مصور 19.5 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-021">
+<a href="assets/images/image_021.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_021.jpg"/>
+</a>
+<figcaption>دليل مصور 19.6 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-022">
+<a href="assets/images/image_022.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_022.jpg"/>
+</a>
+<figcaption>دليل مصور 19.7 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-023">
+<a href="assets/images/image_023.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_023.jpg"/>
+</a>
+<figcaption>دليل مصور 19.8 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-026">
+<a href="assets/images/image_026.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_026.jpg"/>
+</a>
+<figcaption>دليل مصور 19.9 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-029">
+<a href="assets/images/image_029.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_029.jpg"/>
+</a>
+<figcaption>دليل مصور 19.10 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-042">
+<a href="assets/images/image_042.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_042.jpg"/>
+</a>
+<figcaption>دليل مصور 19.11 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-049">
+<a href="assets/images/image_049.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_049.jpg"/>
+</a>
+<figcaption>دليل مصور 19.12 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-057">
+<a href="assets/images/image_057.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_057.jpg"/>
+</a>
+<figcaption>دليل مصور 19.13 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-062">
+<a href="assets/images/image_062.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_062.jpg"/>
+</a>
+<figcaption>دليل مصور 19.14 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-066">
+<a href="assets/images/image_066.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_066.jpg"/>
+</a>
+<figcaption>دليل مصور 19.15 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-070">
+<a href="assets/images/image_070.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_070.jpg"/>
+</a>
+<figcaption>دليل مصور 19.16 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-081">
+<a href="assets/images/image_081.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_081.jpg"/>
+</a>
+<figcaption>دليل مصور 19.17 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-085">
+<a href="assets/images/image_085.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_085.jpg"/>
+</a>
+<figcaption>دليل مصور 19.18 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-091">
+<a href="assets/images/image_091.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_091.jpg"/>
+</a>
+<figcaption>دليل مصور 19.19 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-092">
+<a href="assets/images/image_092.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_092.jpg"/>
+</a>
+<figcaption>دليل مصور 19.20 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-097">
+<a href="assets/images/image_097.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_097.jpg"/>
+</a>
+<figcaption>دليل مصور 19.21 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-100">
+<a href="assets/images/image_100.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_100.jpg"/>
+</a>
+<figcaption>دليل مصور 19.22 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-128">
+<a href="assets/images/image_128.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_128.jpg"/>
+</a>
+<figcaption>دليل مصور 19.23 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-130">
+<a href="assets/images/image_130.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_130.jpg"/>
+</a>
+<figcaption>دليل مصور 19.24 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-133">
+<a href="assets/images/image_133.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_133.jpg"/>
+</a>
+<figcaption>دليل مصور 19.25 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-134">
+<a href="assets/images/image_134.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_134.jpg"/>
+</a>
+<figcaption>دليل مصور 19.26 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-140">
+<a href="assets/images/image_140.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_140.jpg"/>
+</a>
+<figcaption>دليل مصور 19.27 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-146">
+<a href="assets/images/image_146.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_146.jpg"/>
+</a>
+<figcaption>دليل مصور 19.28 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-153">
+<a href="assets/images/image_153.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_153.jpg"/>
+</a>
+<figcaption>دليل مصور 19.29 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-154">
+<a href="assets/images/image_154.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_154.jpg"/>
+</a>
+<figcaption>دليل مصور 19.30 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-164">
+<a href="assets/images/image_164.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_164.jpg"/>
+</a>
+<figcaption>دليل مصور 19.31 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-165">
+<a href="assets/images/image_165.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_165.jpg"/>
+</a>
+<figcaption>دليل مصور 19.32 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-172">
+<a href="assets/images/image_172.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_172.jpg"/>
+</a>
+<figcaption>دليل مصور 19.33 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-178">
+<a href="assets/images/image_178.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_178.jpg"/>
+</a>
+<figcaption>دليل مصور 19.34 — لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها ببصمات ملونة تع…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-19">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-20">
+<div class="appendix-title">
+<h3>20. تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div><span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span><span class="photo-count">2 صورة</span></div>
+</div>
+<p class="caption-note">آلية تشاركية لحل المشكلات؛ يقدّم الطلبة حلولًا للنزاعات ويتم تكريم أفضل الحلول لتعزيز السلوك الإيجابي.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-077">
+<a href="assets/images/image_077.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_077.jpg"/>
+</a>
+<figcaption>دليل مصور 20.1 — تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متص…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-095">
+<a href="assets/images/image_095.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_095.jpg"/>
+</a>
+<figcaption>دليل مصور 20.2 — تكريم نجمة الأسبوع لاختيار أفضل حل للموقف المطروح ضمن الأنشطة التفاعلية لمبادرة أيدٍ متص…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-20">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-21">
+<div class="appendix-title">
+<h3>21. تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة</h3>
+<div><span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span><span class="photo-count">3 صورة</span></div>
+</div>
+<p class="caption-note">استخدام الدراما التربوية لتجسيد مواقف حياتية توضّح معنى التسامح وحل الخلافات بالحوار.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-061">
+<a href="assets/images/image_061.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة" loading="lazy" src="assets/thumbs/thumb_061.jpg"/>
+</a>
+<figcaption>دليل مصور 21.1 — تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-105">
+<a href="assets/images/image_105.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة" loading="lazy" src="assets/thumbs/thumb_105.jpg"/>
+</a>
+<figcaption>دليل مصور 21.2 — تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-123">
+<a href="assets/images/image_123.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز قيم المحبة والاحترام بين الطلبة" loading="lazy" src="assets/thumbs/thumb_123.jpg"/>
+</a>
+<figcaption>دليل مصور 21.3 — تمثيلية بسيطة عن التسامح قُدمت في يوم إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة بهدف تعزيز…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-21">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-22">
+<div class="appendix-title">
+<h3>22. حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div><span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span><span class="photo-count">2 صورة</span></div>
+</div>
+<p class="caption-note">تدريب الطلبة على التعبير واحترام الرأي الآخر من خلال حوار موجّه حول قيمة التسامح.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-166">
+<a href="assets/images/image_166.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_166.jpg"/>
+</a>
+<figcaption>دليل مصور 22.1 — حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-167">
+<a href="assets/images/image_167.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ متصافحة قلوب متسامحة" loading="lazy" src="assets/thumbs/thumb_167.jpg"/>
+</a>
+<figcaption>دليل مصور 22.2 — حوار هادف بين طالبتين عن التسامح وأهمية نشر المحبة والاحترام بين الجميع ضمن مبادرة أيدٍ…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-22">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-23">
+<div class="appendix-title">
+<h3>23. صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمواقف المعروضة ويتم اختيار أفضل الحلول وتكريم أصحابها في الإذاعة المدرسية</h3>
+<div><span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span><span class="photo-count">2 صورة</span></div>
+</div>
+<p class="caption-note">توظيف الإذاعة المدرسية كمنبر تربوي مستمر للتعريف بالمبادرة ونشر رسائل التسامح والمحبة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-096">
+<a href="assets/images/image_096.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمواقف المعروضة ويتم اختيار أفضل الحلول وتكريم أصحابها في الإذاعة المدرسية" loading="lazy" src="assets/thumbs/thumb_096.jpg"/>
+</a>
+<figcaption>دليل مصور 23.1 — صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمو…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-117">
+<a href="assets/images/image_117.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمواقف المعروضة ويتم اختيار أفضل الحلول وتكريم أصحابها في الإذاعة المدرسية" loading="lazy" src="assets/thumbs/thumb_117.jpg"/>
+</a>
+<figcaption>دليل مصور 23.2 — صندوق أيدٍ متصافحة قلوب متسامحة لتقديم حلول المشكلات حيث يشارك الطلبة بكتابة حلولهم للمو…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-23">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-24">
+<div class="appendix-title">
+<h3>24. فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا.</h3>
+<div><span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span><span class="photo-count">5 صورة</span></div>
+</div>
+<p class="caption-note">نشاط موثق ضمن مبادرة أيدٍ متصافحة قلوب متسامحة، يدعم بناء ثقافة مدرسية قائمة على الاحترام وقبول الاختلاف.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-005">
+<a href="assets/images/image_005.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_005.jpg"/>
+</a>
+<figcaption>دليل مصور 24.1 — فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-035">
+<a href="assets/images/image_035.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_035.jpg"/>
+</a>
+<figcaption>دليل مصور 24.2 — فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-058">
+<a href="assets/images/image_058.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_058.jpg"/>
+</a>
+<figcaption>دليل مصور 24.3 — فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-069">
+<a href="assets/images/image_069.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_069.jpg"/>
+</a>
+<figcaption>دليل مصور 24.4 — فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-148">
+<a href="assets/images/image_148.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا." loading="lazy" src="assets/thumbs/thumb_148.jpg"/>
+</a>
+<figcaption>دليل مصور 24.5 — فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-24">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-25">
+<div class="appendix-title">
+<h3>25. فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع</h3>
+<div><span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span><span class="photo-count">5 صورة</span></div>
+</div>
+<p class="caption-note">آلية تشاركية لحل المشكلات؛ يقدّم الطلبة حلولًا للنزاعات ويتم تكريم أفضل الحلول لتعزيز السلوك الإيجابي.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-108">
+<a href="assets/images/image_108.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_108.jpg"/>
+</a>
+<figcaption>دليل مصور 25.1 — فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث ي…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-121">
+<a href="assets/images/image_121.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_121.jpg"/>
+</a>
+<figcaption>دليل مصور 25.2 — فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث ي…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-143">
+<a href="assets/images/image_143.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_143.jpg"/>
+</a>
+<figcaption>دليل مصور 25.3 — فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث ي…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-151">
+<a href="assets/images/image_151.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_151.jpg"/>
+</a>
+<figcaption>دليل مصور 25.4 — فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث ي…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-174">
+<a href="assets/images/image_174.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يشارك الطلبة في تقديم حلول للمشكلات ويتم اختيار أفضل الحلول وتكريمها كنجم الأسبوع" loading="lazy" src="assets/thumbs/thumb_174.jpg"/>
+</a>
+<figcaption>دليل مصور 25.5 — فيديوهات مواقف طلابية عن حل النزاعات والتسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث ي…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-25">العودة إلى بطاقة النشاط ↑</a>
+</section>
+<section class="appendix-activity" id="app-act-26">
+<div class="appendix-title">
+<h3>26. قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات</h3>
+<div><span class="badge" style="--c:#be123c">🤝 مجال العلاقات الاجتماعية</span><span class="photo-count">10 صورة</span></div>
+</div>
+<p class="caption-note">تعزيز الشراكة مع الأسرة والمجتمع المحلي لدعم رسائل المبادرة ونقل أثرها إلى خارج المدرسة.</p>
+<div class="photo-grid">
+<figure class="photo-card" id="photo-011">
+<a href="assets/images/image_011.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_011.jpg"/>
+</a>
+<figcaption>دليل مصور 26.1 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-047">
+<a href="assets/images/image_047.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_047.jpg"/>
+</a>
+<figcaption>دليل مصور 26.2 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-083">
+<a href="assets/images/image_083.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_083.jpg"/>
+</a>
+<figcaption>دليل مصور 26.3 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-093">
+<a href="assets/images/image_093.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_093.jpg"/>
+</a>
+<figcaption>دليل مصور 26.4 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-098">
+<a href="assets/images/image_098.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_098.jpg"/>
+</a>
+<figcaption>دليل مصور 26.5 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-113">
+<a href="assets/images/image_113.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_113.jpg"/>
+</a>
+<figcaption>دليل مصور 26.6 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-114">
+<a href="assets/images/image_114.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_114.jpg"/>
+</a>
+<figcaption>دليل مصور 26.7 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-131">
+<a href="assets/images/image_131.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_131.jpg"/>
+</a>
+<figcaption>دليل مصور 26.8 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-157">
+<a href="assets/images/image_157.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_157.jpg"/>
+</a>
+<figcaption>دليل مصور 26.9 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure>
+<figure class="photo-card" id="photo-162">
+<a href="assets/images/image_162.jpg" target="_blank" title="فتح الصورة بحجم أكبر">
+<img alt="قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض باوربوينت عن أهمية التسامح وتعزيز المحبة والاحترام بين الطالبات" loading="lazy" src="assets/thumbs/thumb_162.jpg"/>
+</a>
+<figcaption>دليل مصور 26.10 — قدمت ولية أمر إحدى الطالبات محاضرة هادفة ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تخللها عرض…</figcaption>
+</figure></div>
+<a class="backlink" href="#act-26">العودة إلى بطاقة النشاط ↑</a>
+</section>
+</section>
+<section class="block" id="media"><h2>عاشرًا: ملحق الأدلة المرئية / الفيديوهات</h2><p class="lead">تمت إضافة الفيديوهات داخل التقرير كأدلة مرئية مرتبطة بالمبادرة. تظهر هنا كبطاقات قابلة للتشغيل داخل المتصفح، مع إمكانية فتح كل فيديو أو تحميله من مجلد <strong>assets/videos</strong>. عند تحويل التقرير إلى PDF ستظهر عناوين الفيديوهات وروابطها، بينما التشغيل المباشر يبقى في نسخة HTML.</p><div class="video-grid">
+<div class="video-card" id="video-001">
+<video controls="" preload="metadata" src="assets/videos/video_001.mp4"></video>
+<h3>1. فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا.</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_001.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-002">
+<video controls="" preload="metadata" src="assets/videos/video_002.mp4"></video>
+<h3>2. فيديوهات تفاعلية بالذكاء الاصطناعي لمواقف طلابية عن حل المشكلات ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يقدم الطلبة حلولاً للنزاعات ويتم اختيار أفضل حل وتكريمه كنجم الأسبوع في الإذاعة المدرسية</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_002.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-003">
+<video controls="" preload="metadata" src="assets/videos/video_003.mp4"></video>
+<h3>3. تم تصميم لوحات جدارية عن التسامح تضمنت عبارات جميلة وجذابة بأسلوب منسق ومميز ثم تمت طباعتها على شكل بوسترات وقامت الطالبات بلصاقها على جدران المدرسة لنشر قيم التسامح والمحبة بين الجميع</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_003.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-004">
+<video controls="" preload="metadata" src="assets/videos/video_004.mp4"></video>
+<h3>4. نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر (2)</h3>
+<div class="meta">مجال التحصيل الدراسي · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_004.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-005">
+<video controls="" preload="metadata" src="assets/videos/video_005.mp4"></video>
+<h3>5. نفذت معلمة غرفة المصادر أنشطة مرتبطة بمبادرة أيدٍ متصافحة قلوب متسامحة حيث تمكنت إحدى الطالبات من كتابة عنوان المبادرة غيبًا وتحليله كما شاركت الطالبات في أنشطة متنوعة عن التسامح داخل غرفة المصادر</h3>
+<div class="meta">مجال التحصيل الدراسي · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_005.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-006">
+<video controls="" preload="metadata" src="assets/videos/video_006.mp4"></video>
+<h3>6. عرض باوربوينت أعدته الطالبات وقدمنه أمام زميلاتهن بالتعاون مع المرشدة المدرسية ومعلمة التربية الإسلامية للتعريف بالتسامح وأهميته ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_006.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-007">
+<video controls="" preload="metadata" src="assets/videos/video_007.mp4"></video>
+<h3>7. فيديو انطلاق مبادرة أيدٍ متصافحة قلوب متسامحة في المدرسة تضمن التعريف بالتسامح وأهميته وصور عنه والتعريف ببصمة التسامح وفريق التسامح تمهيدا لتنفيذ لوحة يشارك فيها جميع طلبة المدرسة ببصماتهم</h3>
+<div class="meta">مجال التخطيط · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_007.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-008">
+<video controls="" preload="metadata" src="assets/videos/video_008.mp4"></video>
+<h3>8. ضمن مبادرة أيدٍ متصافحة قلوب متسامحة نفذت معلمة الظل أنشطة عن التسامح مع الطالب الذي ترافقه وزملائه في الصف وتم توثيقها في فيديو هادف</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_008.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-009">
+<video controls="" preload="metadata" src="assets/videos/video_009.mp4"></video>
+<h3>9. فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا. (3)</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_009.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-010">
+<video controls="" preload="metadata" src="assets/videos/video_010.mp4"></video>
+<h3>10. فيديو قدمت فيه الطالبات عبارات عن التسامح من خلال عرض مميز على الخشب بهدف نشر قيم المحبة والاحترام ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_010.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-011">
+<video controls="" preload="metadata" src="assets/videos/video_011.mp4"></video>
+<h3>11. ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيمة التسامح باستخدام تقنيات الذكاء الاصطناعي، حيث أبدعن في توظيف التكنولوجيا لإيصال رسائل إنسانية تدعو إلى المحبة والاحترام</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_011.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-012">
+<video controls="" preload="metadata" src="assets/videos/video_012.mp4"></video>
+<h3>12. ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيمة التسامح باستخدام تقنيات الذكاء الاصطناعي، حيث أبدعن في توظيف التكنولوجيا لإيصال رسائل إنسانية تدعو إلى المحبة والاحترا (2)</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_012.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-013">
+<video controls="" preload="metadata" src="assets/videos/video_013.mp4"></video>
+<h3>13. فيديوهات توعوية عن قيمة التسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تم نشرها على صفحة المدرسة بهدف تعزيز ثقافة التسامح ونشر روح المحبة والتعاون بين الطلبة من خلال مواقف ورسائل هادفة</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_013.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-014">
+<video controls="" preload="metadata" src="assets/videos/video_014.mp4"></video>
+<h3>14. مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع ومناسب لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div class="meta">مجال التحصيل الدراسي · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_014.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-015">
+<video controls="" preload="metadata" src="assets/videos/video_015.mp4"></video>
+<h3>15. فيديو توعوي عن التسامح ضمن مبادرة أيدٍ متصافحة قلوب متسامحة يهدف إلى نشر قيم المحبة والاحترام وتعزيز السلوك الإيجابي بين الطلبة</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_015.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-016">
+<video controls="" preload="metadata" src="assets/videos/video_016.mp4"></video>
+<h3>16. فيديوهات عن قيمة التسامح وربطها بشهر رمضان المبارك ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تم نشرها على صفحة المدرسة حيث تم تسليط الضوء على أهمية التسامح في هذا الشهر الفضيل وتعزيز روح المحبة والتسامح بين الطلبة</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_016.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-017">
+<video controls="" preload="metadata" src="assets/videos/video_017.mp4"></video>
+<h3>17. فعالية (قلبي مسامح) يرتدي طلابنا اليوم قلوباً رمزية على صدورهم، ليعلنوا من خلالها بداية العمل بمبادرتنا (أيدٍ متصافحة.. قلوب متسامحة)، ولتكون دليلاً على أن قلوبنا بيضاء لا تحمل إلا الحب لزملائنا. (2)</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_017.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-018">
+<video controls="" preload="metadata" src="assets/videos/video_018.mp4"></video>
+<h3>18. فيديوهات تفاعلية بالذكاء الاصطناعي لمواقف طلابية عن حل المشكلات ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يقدم الطلبة حلولاً للنزاعات ويتم اختيار أفضل حل وتكريمه كنجم الأسبوع في الإذاعة المدرسية (3)</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_018.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-019">
+<video controls="" preload="metadata" src="assets/videos/video_019.mp4"></video>
+<h3>19. ضمن مبادرة أيدٍ متصافحة.. قلوبٌ متسامحة قامت طالبات المدرسة بإعداد فيديوهات هادفة عن قيمة التسامح باستخدام تقنيات الذكاء الاصطناعي، حيث أبدعن في توظيف التكنولوجيا لإيصال رسائل إنسانية تدعو إلى المحبة والاحترا</h3>
+<div class="meta">مجال البيئة المدرسية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_019.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-020">
+<video controls="" preload="metadata" src="assets/videos/video_020.mp4"></video>
+<h3>20. ضمن مبادرة أيدٍ متصافحة قلوب متسامحة تم إجراء مقابلات مع أولياء الأمور حيث أشادت إحدى الأمهات بالمبادرة مؤكدة ملاحظتها لتغير إيجابي ملموس على ابنتيها</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_020.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-021">
+<video controls="" preload="metadata" src="assets/videos/video_021.mp4"></video>
+<h3>21. فيديوهات تفاعلية بالذكاء الاصطناعي لمواقف طلابية عن حل المشكلات ضمن مبادرة أيدٍ متصافحة قلوب متسامحة حيث يقدم الطلبة حلولاً للنزاعات ويتم اختيار أفضل حل وتكريمه كنجم الأسبوع في الإذاعة المدرسية (2)</h3>
+<div class="meta">مجال العلاقات الاجتماعية · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_021.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-022">
+<video controls="" preload="metadata" src="assets/videos/video_022.mp4"></video>
+<h3>22. نشاط لطلبة الصف الثالث بالتعاون مع معلمة المصادر  ومعلمة اللغة العربية لتقطيع عنوان مبادرة أيدٍ متصافحة قلوب متسامحة وتعزيز مهارات القراءة واللغة بأسلوب تفاعلي هادف</h3>
+<div class="meta">مجال التحصيل الدراسي · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_022.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-023">
+<video controls="" preload="metadata" src="assets/videos/video_023.mp4"></video>
+<h3>23. لوحة بصمة التعهد بالتسامح التي شارك فيها طلبة المدرسة ومديرتها ومعلماتها  ببصمات ملونة تعبيرا عن التعاهد على نشر التسامح والمحبة ضمن إطلاق مبادرة أيدٍ متصافحة قلوب متسامحة</h3>
+<div class="meta">مجال التخطيط · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_023.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-024">
+<video controls="" preload="metadata" src="assets/videos/video_024.mp4"></video>
+<h3>24. مشهد تعليمي لطلبة الصف التمهيدي للتعريف بقيمة التسامح وتعزيز السلوك الإيجابي بأسلوب ممتع ومناسب لأعمارهم ضمن مبادرة أيدٍ متصافحة قلوب متسامحة555</h3>
+<div class="meta">مجال التحصيل الدراسي · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_024.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+<div class="video-card" id="video-007">
+<video controls="" preload="metadata" src="assets/videos/video_025.mp4"></video>
+<h3>25. نشاط باللغة الإنجليزية تضمن كتابة وقراءة عبارات عن التسامح ثم تعليقها على شجرة التسامح بإشراف معلمتي اللغة الإنجليزية ضمن مبادرة أيدٍ متصافحة قلوب متسامحة.</h3>
+<div class="meta">مجال التخطيط · ملف فيديو مرفق</div>
+<p><a href="assets/videos/video_007.mp4" target="_blank">فتح الفيديو في نافذة مستقلة</a></p>
+</div>
+
+</div></section><section class="block" id="documents"><h2>حادي عشر: مرفقات الاستبانات والملفات الأصلية</h2><p class="lead">يضم هذا القسم الملفات الأصلية المرتبطة بالمبادرة كما وردت في المرفقات، وذلك لإتاحة الرجوع المباشر إلى الخطة والاستبانة عند مراجعة التقرير الإلكتروني.</p><div class="doc-list"><div class="doc-card"><h3>خطة مبادرة قيمة التسامح</h3><p>الملف الأصلي للخطة التنفيذية للمبادرة.</p><p><a href="assets/docs/initiative_plan_tolerance.docx" target="_blank">فتح / تحميل الملف</a></p></div><div class="doc-card"><h3>استبانة قيمة التسامح</h3><p>ملف الاستبانة وتحليل قياس أثر المبادرة.</p><p><a href="assets/docs/student_questionnaire_tolerance.docx" target="_blank">فتح / تحميل الملف</a></p></div></div></section>
+</main>
+<footer class="footer"><div class="container">تم إعداد هذا التقرير بصيغة HTML عربية تفاعلية، مع روابط داخلية مباشرة بين الأنشطة وملحق الأدلة المصورة، وإضافة الفيديوهات وملفات الخطة والاستبانة ضمن المرفقات. <br/>تنبيه: يحتوي التقرير على صور وفيديوهات طلبة؛ يُفضّل مشاركته فقط مع الجهات المخولة بالتقييم والمتابعة.</div></footer>
+<script>
+function filterActs(field, btn) {
+  document.querySelectorAll('.filterbar button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.activity').forEach(card=>{
+    card.style.display = (field==='all' || card.dataset.field===field) ? '' : 'none';
+  });
+}
+</script>
+</body></html>
